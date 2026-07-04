@@ -1,0 +1,63 @@
+/* ============================================
+   Styles Page Liste des Médecins
+   ============================================ */
+
+.doctor-list-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 30px 5% 60px;
+}
+
+.doctor-list-header {
+  margin-bottom: 30px;
+}
+
+.doctor-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* Card médecin */
+.doctor-card {
+  border-radius: 16px !important;
+  overflow: visible !important;
+  position: relative;
+  padding: 25px 20px 20px;
+  text-align: center;
+  transition: var(--transition) !important;
+  border: 1px solid rgba(0, 0, 0, 0.04) !important;
+}
+
+.doctor-card:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Badge disponibilité */
+.availability-badge {
+  position: absolute !important;
+  top: 12px;
+  right: 12px;
+  font-size: 11px !important;
+  height: 24px !important;
+}
+.availability-badge.available {
+  background: #d1fae5 !important;
+  color: #059669 !important;
+}
+.availability-badge.unavailable {
+  background: #fee2e2 !important;
+  color: #dc2626 !important;
+}
+
+/* Avatar médecin */
+.doctor-avatar {
+  width: 90px !important;
+  height: 90px !important;
+  margin: 0 auto 15px !important;
+  border: 3px solid rgba(0, 167, 184, 0.15) !important;
+  font-size: 36px !important;
+  background: linear-gradient(135deg, #00a7b8, #00d4c4) !important;
+}

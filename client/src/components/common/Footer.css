@@ -1,0 +1,129 @@
+/* ============================================
+   Styles Footer
+   ============================================ */
+
+.footer {
+  background: linear-gradient(135deg, #1a1f37 0%, #16213e 100%);
+  color: #c0c0c0;
+  padding: 60px 5% 20px;
+  margin-top: 80px;
+}
+
+.footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Marque */
+.footer-brand {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-brand h3 {
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-heart {
+  color: var(--primary);
+}
+
+.footer-description {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #9ca3af;
+  max-width: 300px;
+}
+
+/* Colonnes */
+.footer-columns {
+  display: flex;
+  flex: 2;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-col {
+  min-width: 150px;
+  flex: 1;
+}
+
+.footer-col h4 {
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-col h4::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 30px;
+  height: 2px;
+  background: var(--primary);
+  border-radius: 2px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 13px;
+  transition: var(--transition);
+}
+
+.footer-col ul li a {
+  color: #9ca3af;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-col ul li a:hover {
+  color: var(--primary);
+  transform: translateX(3px);
+}
+
+.footer-col ul li i {
+  width: 16px;
+  color: var(--primary);
+}
+
+/* Copyright */
+.footer-bottom {
+  max-width: 1400px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: #636e8a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+  }
+}

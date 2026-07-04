@@ -1,0 +1,35 @@
+/* ============================================
+   Styles pages Auth (Login + Register)
+   ============================================ */
+
+.auth-page {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f4f7fe 0%, #e8f4f8 100%);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 20px !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08) !important;
+  border: 1px solid rgba(0, 167, 184, 0.08) !important;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.auth-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #00a7b8 0%, #00d4c4 100%);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  font-size: 28px;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 167, 184, 0.3);
+}
